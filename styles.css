@@ -2228,6 +2228,8 @@ dialog.modal[open] .modal-card {
 .field input[type="time"],
 .field select {
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
   height: 43px;
   padding: 0 13px;
   color: var(--ink);
@@ -3220,6 +3222,9 @@ dialog.modal[open] .modal-card {
   }
   .form-row.two {
     gap: 9px;
+  }
+  .form-row.date-time-row {
+    grid-template-columns: minmax(0, 1fr);
   }
   .form-row.three {
     grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.8fr);
