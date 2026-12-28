@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1f8"/>
+      <stop offset=".48" stop-color="#ffdbe9"/>
+      <stop offset="1" stop-color="#d3f8ef"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffafc"/>
+      <stop offset="1" stop-color="#ecfcf8"/>
+    </linearGradient>
+    <linearGradient id="candyPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb4d0"/>
+      <stop offset="1" stop-color="#ef709d"/>
+    </linearGradient>
+    <linearGradient id="candyMint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c5f8ed"/>
+      <stop offset="1" stop-color="#72d5c1"/>
+    </linearGradient>
+    <linearGradient id="candyButter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1b9"/>
+      <stop offset="1" stop-color="#f3ca6b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="820" fill="url(#bg)"/>
+  <circle cx="500" cy="116" r="158" fill="#ffffff" opacity=".3"/>
+  <circle cx="82" cy="722" r="188" fill="#ffffff" opacity=".28"/>
+  <circle cx="450" cy="668" r="88" fill="#fff1c4" opacity=".6"/>
+
+  <rect x="36" y="36" width="528" height="748" rx="48" fill="#fffcfc" opacity=".88" stroke="#f8dbe7" stroke-width="3"/>
+  <circle cx="300" cy="340" r="183" fill="url(#stage)" stroke="#f0d5e0" stroke-width="3"/>
+  <circle cx="300" cy="340" r="165" fill="none" stroke="#ffd0e2" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round"/>
+
+  <rect x="188" y="78" width="224" height="48" rx="24" fill="#ffffff" stroke="#ffd0de" stroke-width="3"/>
+  <text x="300" y="111" text-anchor="middle" font-size="22" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-weight="600" fill="#b13b6a" letter-spacing="2">舞蹈剧场</text>
+
+  <g transform="translate(300 322) rotate(-11)">
+    <path d="M-130-18 -188-55c-11 19-17 39-17 61 0 22 6 42 17 60l58-38Z" fill="#ffd1e3" stroke="#dc85a6" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M130-18 188-55c11 19 17 39 17 61 0 22-6 42-17 60l-58-38Z" fill="#ffd1e3" stroke="#dc85a6" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="-136" y="-67" width="272" height="134" rx="67" fill="url(#candyPink)" stroke="#da5b88" stroke-width="7"/>
+    <path d="M-83-47c28 25 28 71 0 95M83-47c-28 25-28 71 0 95" fill="none" stroke="#fff0f6" stroke-width="15" stroke-linecap="round" opacity=".76"/>
+    <circle cx="-45" cy="-9" r="9" fill="#752b45"/>
+    <circle cx="45" cy="-9" r="9" fill="#752b45"/>
+    <path d="M-19 18c12 13 27 13 39 0" fill="none" stroke="#752b45" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="-78" cy="19" r="15" fill="#ffc4d7" opacity=".82"/>
+    <circle cx="78" cy="19" r="15" fill="#ffc4d7" opacity=".82"/>
+    <path d="M-102-38c14-14 31-21 49-22" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+  </g>
+
+  <g transform="translate(172 453) rotate(-21)">
+    <path d="M-41-13 -70-39c-8 14-13 29-13 44s5 30 13 44l29-26Z" fill="#c5f5eb" stroke="#62c1ae" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M41-13 70-39c8 14 13 29 13 44s-5 30-13 44L41 23Z" fill="#c5f5eb" stroke="#62c1ae" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-45" y="-35" width="90" height="70" rx="35" fill="url(#candyMint)" stroke="#45ae99" stroke-width="6"/>
+    <circle cx="-16" cy="-4" r="5.5" fill="#255d52"/>
+    <circle cx="16" cy="-4" r="5.5" fill="#255d52"/>
+    <path d="M-8 10c6 6 12 6 18 0" fill="none" stroke="#255d52" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(436 474) rotate(17)">
+    <path d="M-36-11 -62-34c-7 12-11 25-11 38s4 26 11 38l26-23Z" fill="#fff2c2" stroke="#d8b05a" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M36-11 62-34c7 12 11 25 11 38s-4 26-11 38L36 27Z" fill="#fff2c2" stroke="#d8b05a" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="-40" y="-31" width="80" height="62" rx="31" fill="url(#candyButter)" stroke="#cfa03c" stroke-width="6"/>
+    <circle cx="-14" cy="-3" r="5" fill="#6d4d15"/>
+    <circle cx="14" cy="-3" r="5" fill="#6d4d15"/>
+    <path d="M-7 10c5 5 10 5 15 0" fill="none" stroke="#6d4d15" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(138 232) rotate(-18)">
+    <path d="m32 0 5 14.6L51 20l-14 5.4L32 40l-5-14.6L13 20l14-5.4Z" fill="#ffe39b" stroke="#d7a43b" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(464 232) rotate(17)">
+    <path d="m27 0 4.3 12.4 12.4 4.3-12.4 4.3L27 33l-4.3-12L10.3 16.7l12.4-4.3Z" fill="#fffdfe" stroke="#e8a5be" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="#fff5c8" opacity=".85">
+    <circle cx="226" cy="170" r="4"/>
+    <circle cx="388" cy="166" r="3"/>
+    <circle cx="470" cy="344" r="4"/>
+    <circle cx="118" cy="340" r="3"/>
+  </g>
+  <g fill="none" stroke="#df8eac" stroke-width="3.5" stroke-linecap="round" opacity=".6">
+    <path d="M118 482c8 12 8 25 0 38M106 495c4 5 4 11 0 16"/>
+    <path d="M484 520c7 10 7 20 0 31"/>
+  </g>
+
+  <text x="300" y="662" text-anchor="middle" font-size="80" font-family="'ZCOOL KuaiLe','Microsoft YaHei','PingFang SC',sans-serif" fill="#49323f" letter-spacing="8">跳跳糖</text>
+  <path d="M192 696c36 8 73 8 108 0M300 696c36 8 73 8 108 0" fill="none" stroke="#ffb3cf" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f08eb4">
+    <circle cx="232" cy="730" r="6"/>
+    <circle cx="274" cy="730" r="6"/>
+    <circle cx="316" cy="730" r="6"/>
+    <circle cx="358" cy="730" r="6"/>
+  </g>
+  <circle cx="388" cy="730" r="6" fill="#9fe5d8"/>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset=".5" stop-color="#ffedc9"/>
+      <stop offset="1" stop-color="#e6fff8"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#edfcf7"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0b5"/>
+      <stop offset="1" stop-color="#f6c863"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c8f8ed"/>
+      <stop offset="1" stop-color="#81ddcb"/>
+    </linearGradient>
+    <linearGradient id="shellPink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd0e1"/>
+      <stop offset="1" stop-color="#f195b8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="820" fill="url(#bg)"/>
+  <circle cx="114" cy="132" r="166" fill="#ffffff" opacity=".34"/>
+  <circle cx="500" cy="690" r="194" fill="#ffffff" opacity=".3"/>
+  <g fill="#fff6d5" opacity=".85">
+    <circle cx="87" cy="250" r="4"/>
+    <circle cx="505" cy="170" r="4"/>
+    <circle cx="525" cy="248" r="2.8"/>
+    <circle cx="150" cy="434" r="3"/>
+  </g>
+
+  <rect x="36" y="36" width="528" height="748" rx="48" fill="#fffdf9" opacity=".88" stroke="#f7e1d4" stroke-width="3"/>
+  <circle cx="300" cy="340" r="183" fill="url(#stage)" stroke="#f1dccf" stroke-width="3"/>
+  <circle cx="300" cy="340" r="165" fill="none" stroke="#f6dfb4" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round"/>
+
+  <rect x="211" y="78" width="178" height="48" rx="24" fill="#ffffff" stroke="#fbe0b3" stroke-width="3"/>
+  <text x="300" y="111" text-anchor="middle" font-size="22" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-weight="600" fill="#9c6821" letter-spacing="7">舞剧</text>
+
+  <path d="M389 219c-48 1-86 41-86 90 0 50 41 91 91 91 23 0 44-9 60-23-18 8-37 12-58 12-65 0-118-53-118-118 0-22 6-43 17-61 22-49 5-8 94 9Z" fill="url(#moon)" stroke="#d6a136" stroke-width="7" stroke-linejoin="round" transform="rotate(-15 300 305)"/>
+  <g fill="#f7cc6d" opacity=".65">
+    <circle cx="307" cy="272" r="8"/>
+    <circle cx="349" cy="325" r="5"/>
+    <circle cx="314" cy="342" r="4"/>
+  </g>
+
+  <g transform="translate(204 432) rotate(-8)">
+    <path d="M0 31C0 13 30 1 68 1s68 12 68 30c0 9-7 15-16 15H16C7 46 0 40 0 31Z" fill="url(#shell)" stroke="#4fb4a0" stroke-width="6"/>
+    <rect x="10" y="43" width="116" height="21" rx="10" fill="#fff5df" stroke="#d8b483" stroke-width="5"/>
+    <path d="M5 64c0 26 28 43 63 43s63-17 63-43c0-5-4-9-9-9H14c-5 0-9 4-9 9Z" fill="url(#shellPink)" stroke="#d77399" stroke-width="6"/>
+    <path d="M27 25c12-10 28-14 44-12M30 83c10 7 25 11 40 11" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  </g>
+
+  <g transform="translate(350 186) rotate(12)">
+    <path d="m30 0 4.8 13.6L49 18l-14.2 4.4L30 36l-4.8-13.6L11 18l14.2-4.4Z" fill="#fffcfe" stroke="#e6a4be" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(130 242) rotate(-16)">
+    <path d="m26 0 4.2 12 12 4.2-12 4.2L26 33l-4.2-12.6L9.6 16l12.2-4.2Z" fill="#ffe49a" stroke="#d8a437" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#e3b162" stroke-width="4" stroke-linecap="round" opacity=".55">
+    <path d="M455 388c9 12 9 26 0 39M469 400c4 5 4 11 0 16"/>
+    <path d="M122 410c8 11 8 23 0 34"/>
+  </g>
+
+  <text x="300" y="664" text-anchor="middle" font-size="70" font-family="'ZCOOL KuaiLe','Microsoft YaHei','PingFang SC',sans-serif" fill="#49323f" letter-spacing="6">月桂糖霜</text>
+  <path d="M176 696c41 8 83 8 124 0M300 696c41 8 83 8 124 0" fill="none" stroke="#b8eede" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f0c35c">
+    <circle cx="232" cy="730" r="6"/>
+    <circle cx="274" cy="730" r="6"/>
+    <circle cx="316" cy="730" r="6"/>
+    <circle cx="358" cy="730" r="6"/>
+  </g>
+  <circle cx="388" cy="730" r="6" fill="#f4a6c1"/>
+</svg>

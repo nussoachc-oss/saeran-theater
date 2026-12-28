@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7fb"/>
+      <stop offset=".5" stop-color="#ffe1ee"/>
+      <stop offset="1" stop-color="#fff4d9"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfb"/>
+      <stop offset="1" stop-color="#fff1df"/>
+    </linearGradient>
+    <linearGradient id="cake" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8e8"/>
+      <stop offset="1" stop-color="#ffe3b8"/>
+    </linearGradient>
+    <linearGradient id="berry" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9fba"/>
+      <stop offset="1" stop-color="#e85d83"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="820" fill="url(#bg)"/>
+  <circle cx="112" cy="142" r="160" fill="#ffffff" opacity=".34"/>
+  <circle cx="504" cy="704" r="190" fill="#ffffff" opacity=".3"/>
+  <circle cx="72" cy="630" r="54" fill="#c8f5eb" opacity=".65"/>
+
+  <rect x="36" y="36" width="528" height="748" rx="48" fill="#fffcfb" opacity=".88" stroke="#f8dbe4" stroke-width="3"/>
+  <circle cx="300" cy="340" r="183" fill="url(#stage)" stroke="#f2d8dc" stroke-width="3"/>
+  <circle cx="300" cy="340" r="165" fill="none" stroke="#ffd4dc" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round"/>
+
+  <rect x="211" y="78" width="178" height="48" rx="24" fill="#ffffff" stroke="#ffd0dd" stroke-width="3"/>
+  <text x="300" y="111" text-anchor="middle" font-size="22" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-weight="600" fill="#b93c66" letter-spacing="7">话剧</text>
+
+  <ellipse cx="300" cy="478" rx="150" ry="34" fill="#ddf8f3" stroke="#8cd8c9" stroke-width="4"/>
+  <path d="M188 337 300 155l112 182v116c0 14-11 25-25 25H213c-14 0-25-11-25-25V337Z" fill="url(#cake)" stroke="#d7a56b" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M188 344h224M188 397h224" fill="none" stroke="#ffa7c2" stroke-width="16" stroke-linecap="round"/>
+  <path d="M188 388h224" fill="none" stroke="#fff8ea" stroke-width="10" stroke-linecap="round"/>
+  <path d="M215 333c22 18 44-14 71 0 25 13 46-11 68 3 19 12 34 5 42-5" fill="none" stroke="#fffdf8" stroke-width="14" stroke-linecap="round"/>
+  <path d="M231 364c7 15 17 24 29 29" fill="none" stroke="#ffe0cf" stroke-width="7" stroke-linecap="round"/>
+
+  <g transform="translate(300 145)">
+    <path d="M-39 15C-51 0-41-25-22-28-14-47 14-49 24-27 44-26 55-2 42 14 28 33-24 34-39 15Z" fill="#ffabc4" stroke="#dc6a8c" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-8 20C8 9 24 9 35 19 26 41 6 50-12 39-22 28-28 16-8 20Z" fill="url(#berry)" stroke="#d45174" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-6 18c-10-9-9-22 2-27-1 9 4 15 10 18M5 18c2-10 10-17 20-18-2 8-6 14-12 18" fill="#8dd7b3" stroke="#559e7c" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="#ffe7a4">
+      <ellipse cx="-20" cy="1" rx="3" ry="5" transform="rotate(-25 -20 1)"/>
+      <ellipse cx="19" cy="-1" rx="3" ry="5" transform="rotate(24 19 -1)"/>
+      <ellipse cx="4" cy="30" rx="3.2" ry="5"/>
+      <ellipse cx="-13" cy="25" rx="2.7" ry="4.3" transform="rotate(-28 -13 25)"/>
+      <ellipse cx="19" cy="27" rx="2.7" ry="4.3" transform="rotate(28 19 27)"/>
+    </g>
+  </g>
+
+  <g transform="translate(132 250) rotate(-12)">
+    <path d="m28 0 4.4 12.6L45 17l-12.6 4.4L28 34l-4.4-12.6L11 17l12.6-4.4Z" fill="#fffdfd" stroke="#e9a5ba" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(454 232) rotate(15)">
+    <path d="m32 0 5 14.6L51 20l-14 5.4L32 40l-5-14.6L13 20l14-5.4Z" fill="#ffe39b" stroke="#d9a73d" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="#ef7ea8" opacity=".55">
+    <circle cx="146" cy="474" r="7"/>
+    <circle cx="455" cy="458" r="8"/>
+    <circle cx="432" cy="498" r="4"/>
+  </g>
+  <g fill="none" stroke="#e6ad5e" stroke-width="4" stroke-linecap="round" opacity=".55">
+    <path d="M455 164c9 11 9 23 0 35M468 175c4 4 4 9 0 14"/>
+  </g>
+
+  <text x="300" y="664" text-anchor="middle" font-size="66" font-family="'ZCOOL KuaiLe','Microsoft YaHei','PingFang SC',sans-serif" fill="#49323f" letter-spacing="4">草莓奶油号</text>
+  <path d="M158 694c47 8 94 8 142 0M300 694c47 8 94 8 142 0" fill="none" stroke="#ffb4cb" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f39fbe">
+    <circle cx="232" cy="728" r="6"/>
+    <circle cx="274" cy="728" r="6"/>
+    <circle cx="316" cy="728" r="6"/>
+    <circle cx="358" cy="728" r="6"/>
+  </g>
+  <circle cx="388" cy="728" r="6" fill="#a7eadc"/>
+</svg>

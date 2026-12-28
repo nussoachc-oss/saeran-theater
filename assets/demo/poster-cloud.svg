@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset=".5" stop-color="#e9fcf7"/>
+      <stop offset="1" stop-color="#ffeaf2"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#edfdf9"/>
+    </linearGradient>
+    <linearGradient id="frost" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7f9ef"/>
+      <stop offset="1" stop-color="#7bdbc9"/>
+    </linearGradient>
+    <linearGradient id="wrapper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd0e2"/>
+      <stop offset="1" stop-color="#ef8bb0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="820" fill="url(#bg)"/>
+  <circle cx="496" cy="140" r="166" fill="#ffffff" opacity=".38"/>
+  <circle cx="90" cy="692" r="186" fill="#ffffff" opacity=".3"/>
+  <g fill="#fff7d8" opacity=".85">
+    <circle cx="92" cy="276" r="4"/>
+    <circle cx="508" cy="260" r="3.5"/>
+    <circle cx="512" cy="334" r="3"/>
+    <circle cx="152" cy="424" r="3"/>
+  </g>
+
+  <rect x="36" y="36" width="528" height="748" rx="48" fill="#fffefc" opacity=".87" stroke="#f5e2e7" stroke-width="3"/>
+  <circle cx="300" cy="340" r="183" fill="url(#stage)" stroke="#f0dce5" stroke-width="3"/>
+  <circle cx="300" cy="340" r="165" fill="none" stroke="#d4f3ea" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round"/>
+
+  <rect x="211" y="78" width="178" height="48" rx="24" fill="#ffffff" stroke="#d8f1e9" stroke-width="3"/>
+  <text x="300" y="111" text-anchor="middle" font-size="22" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-weight="600" fill="#347e70" letter-spacing="7">音乐会</text>
+
+  <path d="M177 290c-27 0-45-17-45-39 0-20 15-36 35-38 7-33 36-57 72-57 37 0 67 25 73 59 25 0 44 17 44 40 0 22-19 37-45 37H177Z" fill="#fffefa" stroke="#bcdfd6" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M241 272c22 16 56 16 80 0" fill="none" stroke="#ffd5e2" stroke-width="10" stroke-linecap="round"/>
+
+  <path d="M213 416h174l-57 55c-8 8-17 12-30 12s-22-4-30-12l-57-55Z" fill="url(#frost)" stroke="#49ae99" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M250 425h100l-29 28c-7 7-13 7-21 7s-14 0-21-7l-29-28Z" fill="#fff9ec" stroke="#d8b683" stroke-width="4"/>
+  <path d="M224 370h152l13 47H211l13-47Z" fill="url(#wrapper)" stroke="#d76b91" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M240 383v25M281 383v25M322 383v25M363 383v25" fill="none" stroke="#ffeaf3" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <path d="M230 355c25-27 52-37 81-37 30 0 57 10 80 32-18-7-36-11-56-11-24 0-47 5-66 17-13 8-26 7-39-1Z" fill="#ffadc8" stroke="#db6f94" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="300" cy="316" r="20" fill="#6fcfbb" stroke="#3e9f8a" stroke-width="6"/>
+
+  <g transform="translate(419 251) rotate(8)">
+    <path d="M0 0v-65l48-10v62" fill="none" stroke="#e6a1b9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="-10" cy="0" rx="16" ry="11" fill="#ffb8d1" stroke="#d7779b" stroke-width="5"/>
+    <ellipse cx="38" cy="-13" rx="16" ry="11" fill="#ffb8d1" stroke="#d7779b" stroke-width="5"/>
+  </g>
+  <g transform="translate(151 274) rotate(-10)">
+    <path d="M0 0v-52l36-8v48" fill="none" stroke="#8dcfbf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="-8" cy="0" rx="13" ry="9" fill="#a9eadc" stroke="#5bb6a3" stroke-width="4.5"/>
+    <ellipse cx="28" cy="-9" rx="13" ry="9" fill="#a9eadc" stroke="#5bb6a3" stroke-width="4.5"/>
+  </g>
+
+  <g transform="translate(136 236) rotate(-13)">
+    <path d="m30 0 4.7 13.4L48 18l-13.3 4.6L30 36l-4.7-13.4L12 18l13.3-4.6Z" fill="#ffe49b" stroke="#d8a53a" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(471 391) rotate(14)">
+    <path d="m25 0 4 11.5 11.5 4-11.5 4L25 31l-4-11.5L9.5 15.5 21 11.5Z" fill="#fffdfe" stroke="#e8a5be" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#8ccfbe" stroke-width="3.5" stroke-linecap="round" opacity=".6">
+    <path d="M117 414c8 11 8 23 0 34M105 427c4 5 4 11 0 16"/>
+    <path d="M486 462c7 10 7 20 0 30"/>
+  </g>
+
+  <text x="300" y="650" text-anchor="middle" font-size="58" font-family="'ZCOOL KuaiLe','Microsoft YaHei','PingFang SC',sans-serif" fill="#49323f" letter-spacing="2">奶油云朵音乐会</text>
+  <path d="M180 686c40 8 80 8 120 0M300 686c40 8 80 8 120 0" fill="none" stroke="#a5e7d8" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f1a0bf">
+    <circle cx="232" cy="720" r="6"/>
+    <circle cx="274" cy="720" r="6"/>
+    <circle cx="316" cy="720" r="6"/>
+    <circle cx="358" cy="720" r="6"/>
+  </g>
+  <circle cx="388" cy="720" r="6" fill="#f5cd6d"/>
+</svg>
