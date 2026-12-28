@@ -1011,9 +1011,14 @@ img.is-broken {
   align-items: stretch;
 }
 
-.calendar-grid.has-shows .day-cell {
-  aspect-ratio: 2 / 3;
-  min-height: 0;
+/* iOS Safari 中，纯绝对定位子元素的按钮在网格里可能高度为 0。
+   用独立的百分比占位块撑开日期格，避免日历空白。 */
+.cell-spacer {
+  display: block;
+  padding-top: 0;
+}
+.calendar-grid.has-shows .cell-spacer {
+  padding-top: 150%;
 }
 
 .day-cell {

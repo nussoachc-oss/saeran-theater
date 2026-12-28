@@ -1104,6 +1104,7 @@
           aria-pressed="${selected ? 'true' : 'false'}"
           aria-label="${escapeHtml(label)}"
         >
+          <span class="cell-spacer" aria-hidden="true"></span>
           ${cover}
           <span class="day-num">${date.getDate()}</span>
           ${more}
